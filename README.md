@@ -3,7 +3,7 @@ An interactive ASCII art bouquet using a Raspberry Pi Zero 2 W, and has procedur
 
 ## Project Demonstration
 
-![Bouquet Animation](bouquet-demo.gif)
+![Bouquet Animation](bouquet-demo-github.gif)
 
 ## Features
 
